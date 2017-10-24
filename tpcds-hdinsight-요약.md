@@ -1,5 +1,3 @@
-원본 - https://github.com/hdinsight/tpcds-hdinsight
-
 # 1. Clone this repo
    git clone https://github.com/hdinsight/tpcds-hdinsight/ && cd tpcds-hdinsight
 # 2. Run TPCDSDataGen.hql with settings.hql file and set the required config variables
