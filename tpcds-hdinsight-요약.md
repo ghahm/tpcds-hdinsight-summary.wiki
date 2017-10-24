@@ -10,5 +10,5 @@
    for f in queries/*.sql; do for i in {1..10} ; do STARTTIME="`date +%s`";  beeline -u "jdbc:hive2://`hostname -f`:10002/tpcds_pqt;transportMode=http" -i sparksettings.hql -f $f  > $f.run_$i.out 2>&1 ; SUCCESS=$? ; ENDTIME="`date +%s`"; echo "$f,$i,$SUCCESS,$STARTTIME,$ENDTIME,$(($ENDTIME-$STARTTIME))" >> times_pqt.csv; done; done;
 
 ### 참고
-생성된 csv를 기본 container의 /hive 밑으로 복사하기
-hadoop fs -put *.csv /hive
+생성된 csv를 기본 container의 /hive 밑으로 복사하기<br>
+* hadoop fs -put *.csv /hive
