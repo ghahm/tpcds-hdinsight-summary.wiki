@@ -1,1 +1,1 @@
-Welcome to the tpcds-hdinsight-summary wiki!
+원본 - https://github.com/hdinsight/tpcds-hdinsight
